@@ -37,7 +37,7 @@ Issues = "https://github.com/yaq-project/yaqd-hamamatsu/issues"
 dev = ["black", "pre-commit"]
 
 [project.scripts]
-yaqd-minispectro = "yaqd_hamamatsu._minispectro:Minispectro.main"
+yaqd-hamamatsu-minispectro = "yaqd_hamamatsu._hamamatsu_minispectro:HamamatsuMinispectro.main"
 
 
 [tool.black]
