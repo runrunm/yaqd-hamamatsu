@@ -1,0 +1,17 @@
+protocol = "minispectro"
+doc = "Hamamatsu Mini-spctrometer."
+traits = ["has-mapping", "has-measure-trigger", "is-sensor", "uses-serial", "uses-uart", "is-daemon"]
+
+[links]
+source = "https://github.com/runrunm/yaqd-hamamatsu"
+bugtracker = "https://github.com/runrunm/yaqd-hamamatsu/issues"
+
+[installation]
+PyPI = "https://pypi.org/project/yaqd-hamamatsu"
+
+[config]
+
+[state]
+
+[messages]
+
